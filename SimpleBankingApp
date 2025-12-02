@@ -1,0 +1,19 @@
+# 1. Extract your CompleteProjectPackage.zip
+unzip CompleteProjectPackage.zip
+cd FinalBankingProject
+
+# 2. Initialize git
+git init
+
+# 3. Add all project files
+git add .
+
+# 4. Commit
+git commit -m "Initial commit - Simple Banking Application"
+
+# 5. Connect to GitHub
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/SimpleBankingApp.git
+
+# 6. Upload
+git push -u origin main
